@@ -1,28 +1,35 @@
 # 👋 Hi, I'm Chisom Worlu
-🚀 **Full-Stack Developer (Frontend-Led)** | React, Next.js, TypeScript, Python, FastAPI, PostgreSQL, AI Integration  
-Building production applications from concept to deployment, with a focus on real-world impact  
-Currently building **vWorka** (vworka.com) — an AI-powered hiring marketplace for Lagos workers
+🚀 **Software Engineer | AI, Backend & Frontend** | Python, FastAPI, RAG, TypeScript, React, Next.js, PostgreSQL  
+Building production systems from concept to deployment, from multi-agent AI pipelines to healthcare interfaces  
+Currently building **vWorka** ([vworka.com](https://vworka.com)), a job marketplace for blue and grey-collar workers in Nigeria, launching as a mobile app in December 2026
 
 ---
 
 ### 💼 About Me
-- 🎯 Full-stack developer who ships complete products with real users
-- 💡 Proficient in: React, Next.js 15, TypeScript, Python, FastAPI, Supabase, PostgreSQL, OpenAI API
-- 📱 Integrated WhatsApp Business API with Meta Flows encryption (RSA + AES-GCM)
-- 💳 Built payment systems using Paystack API for wallet funding and transaction management
-- 🤖 AI-powered features: automated CV generation, intelligent screening questions, real-time sentiment analysis
-- 🌱 Currently deepening expertise in AI engineering and scalable full-stack architecture
+- 🎯 Software engineer who ships complete products with real users, across frontend, backend, and AI
+- 🧠 Built **ClauseGuard**, a production-grade multi-agent RAG system for contract risk analysis, with hybrid search, cross-encoder reranking, and a fine-tuned open-source model benchmarked against a frontier model
+- 🏥 Sole frontend engineer at **Tracmedy**, a healthcare startup: built the full client from web app to admin dashboard, including telemedicine, AI-driven insights, and payments, at a 95 Lighthouse performance score and 100 SEO
+- 🚀 Founded **vWorka**, built the first version solo on WhatsApp, and grew it to 300 users before rebuilding it as a mobile app
+- 📱 Integrated the WhatsApp Business API directly through Meta, with Flows encryption (RSA + AES-GCM)
+- 💳 Built payment systems with the Paystack API for wallet funding and transaction management
 
-**Current Focus:** Building vWorka and open to Full-Stack / Frontend engineering roles
+**Current Focus:** Building vWorka's mobile app and open to **AI Engineering, Backend, Full-Stack, and Frontend** roles
 
 ---
 
 ### 🎯 Featured Projects
 
+#### **ClauseGuard** | Multi-Agent RAG Contract Risk Analyzer
+- Production-grade system that flags risky clauses in contracts through a 4-agent pipeline
+- Hybrid search with cross-encoder reranking over ChromaDB
+- PostgreSQL audit trail for every analysis, a fine-tuned open-source model benchmarked against a frontier model, CI/CD, and IP-based rate limiting
+- **Tech:** Python, FastAPI, ChromaDB, PostgreSQL, Next.js
+- **GitHub:** [Backend](YOUR_BACKEND_REPO_URL) · [Frontend](YOUR_FRONTEND_REPO_URL) · [Live demo](YOUR_LIVE_URL)
+
 #### **vWorka** | [vworka.com](https://vworka.com)
-- AI-powered hiring marketplace connecting blue and grey-collar workers with employers in Lagos
+- Job marketplace connecting blue and grey-collar workers with employers in Nigeria, built solo and grown to 300 users on WhatsApp, now relaunching as a mobile app
 - WhatsApp Flow registration with RSA + AES-GCM encryption, AI CV generation, Paystack payments, employer invite system
-- **Tech:** Next.js 16, Python/FastAPI, Supabase, PostgreSQL, WhatsApp Business API, OpenAI, Paystack
+- **Tech:** Next.js, Python/FastAPI, Supabase, PostgreSQL, WhatsApp Business API, OpenAI, Paystack
 - **GitHub:** [vworka](https://github.com/Chisomworlu12/vworka)
 
 #### **TrendBoard AI** | [trend-board-ai.vercel.app](https://trend-board-ai.vercel.app)
@@ -35,24 +42,18 @@ Currently building **vWorka** (vworka.com) — an AI-powered hiring marketplace 
 - Migrated from Context API to Redux Toolkit for high-frequency data updates
 - **Tech:** Redux Toolkit, Supabase Edge Functions, OpenAI API, PostgreSQL, GitHub Actions
 
-#### **Finance Dashboard** | [fin-track-five-psi.vercel.app](https://fin-track-five-psi.vercel.app)
-- Interactive financial tracking dashboard with real-time data management and visualisations
-- **Tech:** React, TypeScript, Tailwind CSS
-
-#### **AI Summarizer API**
-- REST API summarising text using OpenAI GPT-3.5 with persistent PostgreSQL storage
-- **Tech:** Python, FastAPI, PostgreSQL, SQLAlchemy, OpenAI API
-- **GitHub:** [ai-summarizer-api](https://github.com/Chisomworlu12/ai-summarizer-api)
-
 ---
 
 ### 🛠️ Tech Stack
 
-**Frontend**
-<p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /></p>
+**AI & LLM**  
+RAG · Multi-Agent Systems · Hybrid Search · Cross-Encoder Reranking · ChromaDB · LLM Fine-Tuning · OpenAI API
 
 **Backend & Databases**
-<p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" /><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" height="40" alt="Firebase" title="Firebase" /></p>
+<p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40" height="40" alt="Supabase" title="Supabase" /><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" height="40" alt="Firebase" title="Firebase" /></p>
+
+**Frontend**
+<p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /></p>
 
 **Tools & DevOps**
 <p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" title="VS Code" /></p>
@@ -61,16 +62,16 @@ Currently building **vWorka** (vworka.com) — an AI-powered hiring marketplace 
 
 ### 🎓 Experience
 
-**Lead Developer — vWorka** | *March 2026 – Present*
-- Built complete product architecture: Next.js 16 frontend, Python/FastAPI bot, Supabase PostgreSQL backend
-- Integrated WhatsApp Business API with encrypted Flow forms, Paystack payments, and OpenAI features
+**Founder & Software Engineer — vWorka** | *March 2026 – Present*
+- Built the first version solo on WhatsApp, growing it to 300 users and 248 jobs posted, with a direct Meta WhatsApp Business API integration, Paystack payments, and an OpenAI-powered job posting pipeline
+- Led a full V1 rebuild against real user data, and am now building the mobile app launching in December 2026
 
-**Frontend Developer Intern — Tracmedy** | *May 2026 – Present*
-- Built authentication system, clinician admin dashboard, and pre-launch waitlist flow
-- Next.js, TypeScript, Tailwind CSS, Supabase
+**Frontend Engineer — Tracmedy** | *May 2026 – Present*
+- Sole frontend engineer: built the full client from the web app to the admin dashboard, including telemedicine, care episodes, role-based permissions, AI-driven insights, and payments
+- Optimized performance to a 95 Lighthouse performance score and 100 SEO score
 
 **Frontend Developer Intern — Bondah** | *May 2026 – June 2026*
-- Redesigned marketing website, built first React Native mobile app, improved Core Web Vitals
+- Redesigned the marketing website, built the first React Native mobile app, and improved Core Web Vitals
 
 **Frontend Developer (Freelance) — Rudratek, India** | *Feb 2026 – Apr 2026*
 - Delivered production-ready Next.js 15 features with 100% Figma design accuracy
@@ -89,10 +90,10 @@ Currently building **vWorka** (vworka.com) — an AI-powered hiring marketplace 
 ---
 
 ### 🌐 Let's Connect
-- 💼 **Portfolio:** [chisom-portfoilio.vercel.app](https://chisom-portfoilio.vercel.app)
+- 💼 **Portfolio:** [chisomworlu.xyz](https://chisomworlu.xyz)
 - 🔗 **LinkedIn:** [linkedin.com/in/Chisomworlu](https://www.linkedin.com/in/Chisomworlu)
 - 📧 **Email:** worluchisom4real@gmail.com
-- 🌍 Open to Full-Stack / Frontend engineering roles, freelance collaboration and building impactful products
+- 🌍 Open to AI Engineering, Backend, Full-Stack, and Frontend roles, plus freelance collaboration and building impactful products
 
 ---
 
