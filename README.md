@@ -24,13 +24,7 @@ Currently building **vWorka** ([vworka.com](https://vworka.com)), a job marketpl
 - Hybrid search with cross-encoder reranking over ChromaDB
 - PostgreSQL audit trail for every analysis, a fine-tuned open-source model benchmarked against a frontier model, CI/CD, and IP-based rate limiting
 - **Tech:** Python, FastAPI, ChromaDB, PostgreSQL, Next.js
-- **GitHub:** [Backend](YOUR_BACKEND_REPO_URL) · [Frontend](YOUR_FRONTEND_REPO_URL) · [Live demo](YOUR_LIVE_URL)
-
-#### **vWorka** | [vworka.com](https://vworka.com)
-- Job marketplace connecting blue and grey-collar workers with employers in Nigeria, built solo and grown to 300 users on WhatsApp, now relaunching as a mobile app
-- WhatsApp Flow registration with RSA + AES-GCM encryption, AI CV generation, Paystack payments, employer invite system
-- **Tech:** Next.js, Python/FastAPI, Supabase, PostgreSQL, WhatsApp Business API, OpenAI, Paystack
-- **GitHub:** [vworka](https://github.com/Chisomworlu12/vworka)
+- **GitHub:** [Backend](https://github.com/Chisomworlu12/ClauseGuard) · [Frontend](https://github.com/Chisomworlu12/ClauseGuard-Frontend) · [Live demo](https://clauseguard-tawny.vercel.app)
 
 #### **TrendBoard AI** | [trend-board-ai.vercel.app](https://trend-board-ai.vercel.app)
 - Financial intelligence dashboard with AI-driven visualisations and real-time sentiment analysis
