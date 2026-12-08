@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Chisom Worlu
 🚀 **Software Engineer | AI, Backend & Frontend** | Python, FastAPI, RAG, TypeScript, React, Next.js, PostgreSQL  
 Building production systems from concept to deployment, from multi-agent AI pipelines to healthcare interfaces  
-Currently building **vWorka** ([vworka.com](https://vworka.com)), a job marketplace for blue and grey-collar workers in Nigeria, launching as a mobile app in December 2026
+Currently building **vWorka** ([vworka.com](https://vworka.com)), a job marketplace for blue and grey-collar workers in Nigeria, launching as a mobile app soon
 
 ---
 
